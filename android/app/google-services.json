@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746180464568",
+    "project_id": "trackz-marathon",
+    "storage_bucket": "trackz-marathon.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746180464568:android:ade5ea7497404b9272c94d",
+        "android_client_info": {
+          "package_name": "com.example.tracks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLWVrnpwpWEHCyDt9oyLqhQyvNdFEIx4o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
